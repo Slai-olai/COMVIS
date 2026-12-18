@@ -15,7 +15,7 @@ from torchvision.models.detection.faster_rcnn import FastRCNNPredictor
 from torchvision.models.detection.mask_rcnn import MaskRCNNPredictor
 
 # GANTI dengan username dan nama repositori GitHub-mu
-URL_BOBOT = "https://github.com/USERNAME/NAMA-REPO/releases/download/v1.0/"
+URL_BOBOT = "https://github.com/Slai-olai/comvis/releases/download/v1.0/"
 FILE_UNET = "unet_keramba.pt"
 FILE_MASK = "maskrcnn_keramba_v2.pt"
 
